@@ -1,0 +1,10 @@
+# 求真 Veritas · 运行依赖
+# 实测环境：Python 3.13.14 / Windows 11（2026-11-09）
+# 装法：pip install -r requirements.txt
+
+openai>=3.17.0          # 调阿里云百炼（兼容 OpenAI 协议）：拆题 + 写作
+requests>=2.34.2        # 抓网页正文 + 调搜索 API
+trafilatura>=2.3.1      # 正文抽取（第 3 格的教学对照库，主流程用它兜底）
+
+# 只有 step9_langgraph.py（第 9 格 LangGraph 重构演示）用到，主流程不依赖
+langgraph>=1.2.12

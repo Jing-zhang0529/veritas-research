@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "note": "每周五自动跑的监控清单。改这里就能改跑什么，不用动代码。",
+  "schedule": {
+    "weekday": "FRI",
+    "time": "07:00",
+    "why": "周五早上跑：一周的新岗位/新技术刚好沉淀完，跑完您起床就能看"
+  },
+  "budget_approved": {
+    "by": "用户",
+    "at": "2026-11-09 11:11",
+    "note": "同意沿用本人给的默认值：单条 ¥0.15 / 整份清单 ¥0.45 / 日提醒线 ¥2.00。以后要改，改这里 + run_veritas.py 的同名常量。"
+  },
+  "defaults": {
+    "facets": 3,
+    "workers": 3,
+    "budget": 0.15
+  },
+  "budget_total": 0.45,
+  "decision_2026_11_09": "第 1、2 条保留「最近新增 / 现在」这类时效措辞（用户选 B）：宁可每周如实报「未确认」，也不拿静态 JD 冒充时效结论。代价是这两条经常答不出，解法是在第 12 格补「抓材料发布日期」，而不是把问题改软。",
+  "items": [
+    {
+      "id": "chengdu_ai_jobs",
+      "enabled": true,
+      "question": "成都 AI Agent 和 AI 应用岗位 最近新增了哪些 要求什么技能",
+      "why": "求职靶子：这周该学什么，由它说了算"
+    },
+    {
+      "id": "beijing_ai_salary",
+      "enabled": true,
+      "question": "北京 AI Agent 和大模型应用岗位 现在的薪资区间和远程办公比例",
+      "why": "谈判底气：谈薪前先知道行情天花板与地板"
+    },
+    {
+      "id": "rag_production",
+      "enabled": true,
+      "question": "企业级 RAG 和 Agent 在生产环境落地 最新的实践做法和踩过的坑",
+      "why": "技术手感：面试时能讲「别人踩过什么坑、我怎么避」"
+    }
+  ]
+}

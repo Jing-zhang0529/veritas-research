@@ -1,0 +1,29 @@
+# ---------- 密钥：永远不要提交 ----------
+.env
+.env.*
+!.env.example
+
+# ---------- 运行产物 ----------
+cache/
+_bench_serial/
+_bench_parallel/
+materials.json
+veritas_state.db      # 第 10 格的运行时存档（里面有模型输出，不提交）
+*.db
+
+# ---------- Python ----------
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# ---------- 运行日志（单次跑几百个，体积大且含过程数据）----------
+logs/
+*.log
+!ruler_selftest.*
+
+
+# 向量缓存（可重新生成）
+embed_cache.json.gz
+*.gz
+
